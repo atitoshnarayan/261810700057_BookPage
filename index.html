@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PageNest | Sample Bookstore Page</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        footer {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="site-header">
+        <h1>PageNest</h1>
+        <p>Your imaginary corner for good books.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About the Store</h2>
+            <p>
+                Welcome to PageNest, where you get <strong>Free delivery on your 1<sup>st</sup> order</strong> on every sample title.
+                A good book is <em>always</em> a good friend. We live by the thought <i>Kitabein gyan ka sacha sagar hain</i>.
+                <em>This is a practice page and <strong>does not sell real books</strong></em>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Featured Books</h2>
+
+            <div class="books-container">
+                <div class="book-card">
+                    <h3><i class="fa-solid fa-book-open"></i> The Little Coder</h3>
+                    <p>A friendly introduction to coding fundamentals for beginners — <b>₹199</b></p>
+                </div>
+
+                <div class="book-card">
+                    <h3><i class="fa-solid fa-book-open"></i> Chemistry Made Easy</h3>
+                    <p>Simple lab reactions explained clearly, from water to H<sub>2</sub>SO<sub>4</sub> — <b>₹249</b></p>
+                </div>
+
+                <div class="book-card">
+                    <h3 style="color: #b84a14;"><i class="fa-solid fa-book-open"></i> Maths Magic</h3>
+                    <p>Master tricky algebra identities like x<sup>3</sup> + y<sup>3</sup> with visual steps — <b>₹299</b></p>
+                </div>
+            </div>
+
+            <div class="store-buttons">
+                <button type="button">Browse Books</button>
+                <button type="button">View Offers</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <ul class="store-contact">
+                <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+                <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+                <li><i class="fa-solid fa-store"></i> Shop No. 0</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>PageNest - practice page by [Your Name].</p>
+    </footer>
+
+    <!--
+        Task 7: The inline style on the Maths Magic h3 overrides the external style.css h3 rule because inline styles have higher specificity in the CSS cascade.
+        Task 8: The live padding change made in Chrome DevTools disappeared after refreshing because DevTools only modifies the temporary copy loaded in the browser, not the saved style.css file on disk.
+    -->
+</body>
+</html>
